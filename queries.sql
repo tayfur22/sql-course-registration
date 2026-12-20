@@ -69,14 +69,14 @@ WHERE e.semester = 'Payız 2026'
 GROUP BY s.student_id, s.full_name
 ORDER BY total_credits DESC, s.full_name;
 
--- Q11: UPDATE - Orxan Semedovun Payiz 2026-da MATH101 qiymeti sehv daxil edilib (62 -> 68).
+-- Q11: UPDATE - qiymeti sehv daxil edilib
 UPDATE enrollments
 SET grade = 68
 WHERE student_id = 'S106'
   AND course_code = 'MATH101'
   AND semester = 'Payız 2026';
 
--- Q12: DELETE - Kamran Nebiyev Payiz 2026-da CS310 kursundan cixir.
+-- Q12: DELETE - telebe kursdan cixir.
 DELETE FROM enrollments
 WHERE student_id = 'S110'
   AND course_code = 'CS310'

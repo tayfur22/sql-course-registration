@@ -1,6 +1,7 @@
 # Tələbələrin kurslara qeydiyyatı
 
 Tayfur Tağızadə, M636A
+
 Seymur Məmmədov, M636A
 
 ## İstifadə olunan DBMS
