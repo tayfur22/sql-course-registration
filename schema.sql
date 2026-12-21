@@ -41,7 +41,7 @@ CREATE TABLE student_phones (
 CREATE TABLE courses (
     course_code   VARCHAR(10)  PRIMARY KEY,
     title         VARCHAR(100) NOT NULL,
-    credits       SMALLINT     NOT NULL CHECK (credits BETWEEN 1 AND 6),
+    credits       INT          NOT NULL CHECK (credits BETWEEN 1 AND 6),
     dept_id       INT          NOT NULL,
     instructor_id INT          NOT NULL,
     FOREIGN KEY (dept_id) REFERENCES departments(dept_id),
